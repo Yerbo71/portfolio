@@ -1,0 +1,66 @@
+{
+  "hero": {
+    "title": "Frontend Developer",
+    "subtitle": "& UI/UX Enthusiast",
+    "description": "Building beautiful, responsive, and user-friendly web experiences with modern technologies.",
+    "viewWork": "View Work",
+    "contactMe": "Contact Me"
+  },
+  "about": {
+    "title": "About Me",
+    "p1": "I am a passionate Frontend Developer with a keen eye for design and a drive to create seamless digital experiences. With a strong foundation in modern web technologies, I specialize in building responsive, accessible, and performant applications.",
+    "p2": "My journey in web development started with a curiosity for how things work on the internet, which quickly turned into a career. I love solving complex problems and turning ideas into reality through code."
+  },
+  "experience": {
+    "title": "Experience",
+
+    "role1": "Frontend Developer",
+    "company1": "iBEC Systems",
+    "period1": "November 2025 — Present",
+    "desc1": "Development and support of interfaces, performance optimization and client-side logic within corporate web applications.",
+
+    "role2": "Frontend Developer",
+    "company2": "The Quark Limited",
+    "period2": "March 2025 — October 2025",
+    "desc2": "Development of a logistics CRM system: interfaces, REST integrations, loading optimization, architecture and UX improvement.",
+
+    "role3": "Frontend Developer",
+    "company3": "alabs.team",
+    "period3": "May 2024 — February 2025",
+    "desc3": "Participation in creating industry platforms: industry, logistics, oil products. UI development, Next.js, integrations and optimization.",
+
+    "role4": "Frontend Developer",
+    "company4": "Startup",
+    "period4": "November 2023 — May 2024",
+    "desc4": "Interface development, API integrations, render optimization and support of the client side of web applications."
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "title1": "Logistics CRM System",
+    "desc1": "Web application for managing logistics processes: tracking, orders, integrations and analytics.",
+    "title2": "National Industrial Information System",
+    "desc2": "Complex interface part of a state platform: SSR/SSG, architecture, optimization.",
+    "title3": "LogisticConnect Logistics Platform",
+    "desc3": "UI modules, maps, analytics, GraphQL and API integrations.",
+    "title4": "Munaisat.kz B2B Platform",
+    "desc4": "Interfaces for wholesale trade of oil products: tables, filters, charts."
+  },
+  "skills": {
+    "title": "Skills",
+    "items": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "REST", "GraphQL", "Git"]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "desc": "I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!"
+  },
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
